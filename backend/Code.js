@@ -32,13 +32,13 @@
 
 // ===================== À REMPLIR POUR CHAQUE CLIENT =====================
 // Les 4 lignes suivantes sont les SEULES à changer dans le code pour un nouveau client. Tout le reste se règle dans le Portail.
-const FESTIVAL = 'Mon Festival 2027';                 // nom par défaut (remplacé par « Nom de l'édition » dans le Portail)
+const FESTIVAL = 'Mon Festival 2027';
 
-const ACCESS_CODE = 'CODE-A-CHANGER';                // vérifié par le script seulement (il n'est plus écrit dans index.html)
+const ACCESS_CODE = 'CODE-A-CHANGER';
 
-const ROOT_FOLDER_ID = 'ID-DU-DOSSIER-DRIVE';         // l'identifiant du dossier Drive principal du client
+const ROOT_FOLDER_ID = 'ID-DU-DOSSIER-DRIVE';
 
-const SHEET_ID = 'ID-DU-SHEET';                      // l'identifiant du Sheet de la 1re édition (les éditions suivantes sont dans la liste des éditions)
+const SHEET_ID = 'ID-DU-SHEET';
 // ========================================================================
 
 // ---- Éditions : chaque édition a son Sheet et son dossier Drive. Le script, les comptes, le mot de passe administrateur et les options sont ceux du CLIENT.
@@ -1932,7 +1932,7 @@ function docPutImage_(paragraph, id, maxWidth, maxHeight) {
 // ---------- Habillage aquarelle des documents ----------
 // Les images viennent du dossier ASSETS du Drive (noms exacts des fichiers). Si une image manque, le document reste beau sans elle.
 // Facultatif : une image large nommée « DOC BANNER.png » (environ 1030 x 240) s'affiche en bandeau tout en haut.
-const DOC_ASSETS_FOLDER_ID = 'ID-DU-DOSSIER-ASSETS-PRIVE';   // m2.15 : 5e ligne du client (facultative) : le dossier Drive des images des fiches. Jamais dans GitHub.
+const DOC_ASSETS_FOLDER_ID = 'ID-DU-DOSSIER-ASSETS-PRIVE';
 const DOC_ICONES_POLES = {
   'Artiste': 'ICON ARTISTE.png', 'Atelier': 'ICON ATELIER.png', 'Bien-être': 'ICON BIEN-ETRE.png', 'Artisan': 'ICON ARTISAN.png',
   "Services": 'ICON MOON AND START - ENTRE DEUX MONDES.png', 'Restauration': 'ICON FOOD TRUCK.png', 'Autre': 'ICON STAND.png', 'Bénévole': 'BENEVOLES.png'
