@@ -1,8 +1,8 @@
 {
-  "id": "./equipe.html",
-  "name": "Portail Festival",
-  "short_name": "Portail",
-  "description": "Le portail des équipes du festival : candidatures, dossiers et emails.",
+  "id": "/ouest-ecstatic-portail/equipe.html",
+  "name": "Portail Ouest Ecstatic",
+  "short_name": "Ouest Ecstatic",
+  "description": "Le portail des équipes du festival Ouest Ecstatic : dossiers, emails et plannings.",
   "lang": "fr",
   "dir": "ltr",
   "start_url": "./equipe.html",
