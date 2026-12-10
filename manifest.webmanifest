@@ -1,5 +1,4 @@
 {
-  "id": "/ouest-ecstatic-portail/equipe.html",
   "name": "Portail Ouest Ecstatic",
   "short_name": "Ouest Ecstatic",
   "description": "Le portail des équipes du festival Ouest Ecstatic : dossiers, emails et plannings.",
@@ -34,5 +33,6 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "id": "/ouest-ecstatic-portail/equipe.html"
 }
